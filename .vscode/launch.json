@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build with MSYS2-UCRT64",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "${file}",
+        "-o",
+        "${fileDirname}/${fileBasenameNoExtension}.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"],
+      "detail": "Build using MSYS2 UCRT64 environment"
+    }
+  ],
+  "configurations": [
+    {
+      "type": "java",
+      "name": "longsubstr",
+      "request": "launch",
+      "mainClass": "longsubstr",
+      "projectName": "javaa_350a3d56"
+    },
+    {
+      "type": "java",
+      "name": "lonsubstrwatmostkdischar",
+      "request": "launch",
+      "mainClass": "lonsubstrwatmostkdischar",
+      "projectName": "javaa_350a3d56"
+    }
+  ]
+}
